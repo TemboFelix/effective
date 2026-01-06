@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Me</title>
+ <style>
+    .back-btn {
+  margin: 20px;
+  padding: 10px 18px;
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.back-btn:hover {
+  background: #444;
+}
+
+.about {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.about-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px 0;
+}
+
+.image-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.image-gallery img {
+  width: 45%;
+  border-radius: 10px;
+}
+
+ </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">⬅ Back to Home</button>
+
+  <section class="about">
+    <h1>About Me</h1>
+
+    <img src="img/FETEL.jpeg" alt="Felix Tembo" class="about-img">
+
+    <p>
+      My name is Felix Tembo, a passionate student and aspiring web developer.
+      I enjoy building interactive websites and learning new technologies.
+    </p>
+
+    <p>
+      I have a strong interest in programming, mathematics, and digital logic
+      design. I also enjoy working on football-related web projects.
+    </p>
+
+    <div class="image-gallery">
+      <img src="img/pic7.jpeg" alt="Coding">
+      <img src="img/pic4.jpeg" alt="Football Projects">
+    </div>
+
+    <p>
+      My goal is to become a professional software developer and contribute
+      to innovative technology solutions.
+    </p>
+  </section>
+
+  <script >
+    function goBack() {
+  window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>

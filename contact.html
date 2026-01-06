@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Me</title>
+  <style>
+    /* ---------- Responsive Design ---------- */
+
+    body{
+      background-color: aqua;
+    }
+/* Tablets */
+@media (max-width: 768px) 
+{}
+  .contact {
+    max-width: 90%;
+    padding: 15px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 15px;
+  }
+
+footer {
+  background: #028b89;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  .contact {
+    padding: 10px;
+  }
+
+  .contact h1 {
+    font-size: 22px;
+  }
+
+  .contact p {
+    font-size: 14px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .contact-form button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  footer {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn power-btn" onclick="goBack()">⬅ Back to Home</button>
+
+  <section class="contact">
+    <h1>Contact Me</h1>
+
+    <p>
+      If you would like to work with me, ask a question, or give feedback,
+      feel free to contact me using the form below.
+    </p>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Felix Tembo. All Rights Reserved.</p>
+    <p>Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script >
+    function goBack() {
+  window.location.href = "index.html";
+}
+
+  </script>
+</body>
+</html>

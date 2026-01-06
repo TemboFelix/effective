@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <style>
+    /* ---------- General ---------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: #7b9b90;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* ---------- Navigation ---------- */
+nav {
+  background: #2702f9;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  padding: 12px 18px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #555;
+}
+
+/* ---------- Main Section ---------- */
+.home {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #028b89;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+section h2 {
+text-align: center;
+text-decoration: none;
+}
+
+/* ---------- Responsive Design ---------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .profile-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  nav a {
+    padding: 10px;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  header p {
+    font-size: 14px;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    text-align: center;
+    border-top: 1px solid #444;
+  }
+
+  .home {
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  footer {
+    font-size: 12px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="img/FETEL.jpeg" alt="Felix Tembo Profile Photo" class="profile-img">
+    <h1>Felix Tembo</h1>
+    <p>Student | Web Developer | Tech Enthusiast</p>
+    <p>Passionate about building modern, user-friendly web applications</p>
+  </header>
+
+  <nav>
+    <a href="about.html">About Me</a>
+    <a href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section>
+    <h2>Welcome</h2>
+    <p>
+      Welcome to my personal portfolio website. This platform highlights my
+      academic journey, technical skills, and hands-on projects.
+    </p>
+
+    <p>
+      I have experience working with HTML, CSS, JavaScript, and programming
+      fundamentals, and I enjoy creating interactive and responsive websites.
+    </p>
+
+    <p>
+      Feel free to explore the different sections to learn more about me,
+      view my projects, and get in touch.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Felix Tembo. All Rights Reserved.</p>
+    <p>Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+</body>
+</html>

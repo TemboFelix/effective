@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Projects</title>
+ 
+  <style>
+    body{
+      background-color: rgb(103, 138, 90);
+    }
+    .projects {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.project-card {
+  background: #88b3b3;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 300px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.project-card h3 {
+  margin-top: 10px;
+}
+
+.project-card p {
+  font-size: 14px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #028b89;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+ 
+  </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">⬅ Back to Home</button>
+
+  <section class="projects">
+    <h1>My Projects</h1>
+
+    <div class="project-card">
+      <img src="img/pic5.jpeg" alt="Football Website Project">
+      <h3>Football Website</h3>
+      <p>
+        A football-themed website displaying fixtures, results, and team
+        achievements using HTML, CSS, and JavaScript.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <img src="img/FKT.jpeg" alt="Personal Portfolio">
+      <h3>Personal Portfolio</h3>
+      <p>
+        A responsive personal portfolio showcasing my skills, background,
+        and projects.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <img src="img/pic6.jpeg" alt="Academic Project">
+      <h3>Academic Projects</h3>
+      <p>
+        University coursework projects including programming assignments
+        and technical reports.
+      </p>
+    </div>
+
+  </section>
+
+
+  <footer>
+    <p>&copy; 2026 Felix Tembo. All Rights Reserved.</p>
+    <p>Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script >
+    function goBack() {
+  window.location.href = "index.html";
+}
+
+  </script>
+</body>
+</html>
